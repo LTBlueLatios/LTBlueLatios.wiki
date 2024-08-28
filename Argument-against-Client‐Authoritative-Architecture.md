@@ -1,0 +1,13 @@
+I personally believe the way client-server authoritative architecture is being used nowadays is inherently flawed. Every client is responsible for processing logic, which causes the issue of standardisation. Not every client is the same; some run fast, some run slow, and some might even run weirdly.
+
+Not to mention, having all logic processed by the client brings in exploits and cheats. Clients are free to modify the world at will, and making the server authenticate is just backward logic; you might as well just have all logic processed on the server.
+
+A main contending argument for having logic processed client-side is that it makes the game smoother. This is ironic, games with this type of logic are notorious for having very severe lag-backs. 
+
+These lagbacks can only be caused by 2 things (as far as I know):
+1. The world logic (collisions, movement, etc) is coded incredibly horribly. As bad as it is, in this argument, it is a perfect point and the blame is therefore shifted towards incompetence. This issue can be immediately resolved by making the server authoritative again, but replicating the physics engine client-side only for "prediction" purposes.
+2. The server uses backward logic by limiting the total amount of ping a player has / how unstable their connection is. This is backward because if part of the reason logic is processed is to compensate for lag if you lag back based on lag then you're contradicting yourself.
+
+Another compelling point is that it's almost logically impossible to make the experience seem smooth. The user will always be able to tell the effects of ping. For example, the health of a player will not drop unless the necessary world state is received. Yes, this can also be simulated client side, but then you face more potential desync issues and more frustration from the player. Yes, this is technically exacerbated on logic only processed in the server, however, it isn't much of a difference. Especially on low ping, nobody would tell the difference anyway. There's nothing you can do to obscure the fact that you're behind in time or ahead of it in a game client, you can only do so much as to obscure it.
+
+This also leads to another point. Why do we have to compensate for the people with high ping/packet loss? Why do we have to compensate for an issue that is not our problem? If the user is in such a situation where they will face this scenario, then it's already over for them. The issue is a third-party problem that is out of our control, and as much as we can try to mitigate it, it will always be a loss.
