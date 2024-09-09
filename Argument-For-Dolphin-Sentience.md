@@ -1,0 +1,1 @@
+This argument supports the topic of dolphin sentience and lays a foundation for the proceeding if this argument is true.
