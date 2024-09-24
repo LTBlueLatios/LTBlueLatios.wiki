@@ -12,7 +12,7 @@ Details of the so-called "exploit" can be best explained by the original scammer
 
 If you have read over the document or taken a glance at least, you will realise that the exploit requires a userscript [Attachment 2], which is already a red flag. 
 
-The userscript itself is obfuscated, as always. However, formatting the userscript shows that strings aren't exactly obfuscated, which led to a discovery shown in [Attachment 3]. Through a process of Javascript deobfuscators (Informal Note: lol imagine not using JScrambler) and some recoding, I was able to extrapolate most of the logic into [Attachment 4]. 
+The userscript itself is obfuscated, as always. However, formatting the userscript shows that strings aren't exactly obfuscated, which led to a discovery shown in [Attachment 3]. Through a process of Javascript deobfuscators and some recoding, I was able to extrapolate most of the logic into [Attachment 4]. 
 
 The userscript targets a user through an XSS Self Attack, where the user willingly injects a malicious script. This userscript replaces the Bitcoin payment element with a custom one, where instead of the Bitcoin being sent to the store it is sent to the scammer. Their wallet addresses can be found in the variable `bitcoinAddresses` in [Attachment 4].
 
