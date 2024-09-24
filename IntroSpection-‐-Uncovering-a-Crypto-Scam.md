@@ -1,8 +1,6 @@
 ## Abstract
 
-This document was curated by BlueLatios.
-
-_This document is a [scam] investigation. The investigation was a solo iteration taken with immediate action._
+This document was curated by BlueLatios. The subject of this document is a [scam] investigation. The investigation was a solo iteration taken with immediate action.
 
 ### Contents
 
