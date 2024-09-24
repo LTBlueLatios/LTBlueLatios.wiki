@@ -6,19 +6,19 @@ _This document is a [scam] investigation. The investigation was a solo iteration
 
 ### Contents
 
-On 9/23/24 at around 10:30 AM (GMT+9), a massive spam on pastebin.com occurred detailing a "zero day bypass" which could earn you unlimited gift cards. Knowing that it was too good to be true, I decided to investigate this so called exploit.
+On 9/23/24 at around 10:30 AM (GMT+9), massive spam on pastebin.com occurred detailing a "zero-day bypass" that could earn you unlimited gift cards. Knowing it was too good to be true, I investigated this so-called exploit.
 
-Details of the so called "exploit" can be best explained by the original scammer's PDF document [Attachment 1].
+Details of the so-called "exploit" can be best explained by the original scammer's PDF document [Attachment 1].
 
-If you have read over the document, or took a quick glance at least, you will realise that the exploit requires a userscript [Attachment 2], which in of itself is already a red flag. 
+If you have read over the document or taken a glance at least, you will realise that the exploit requires a userscript [Attachment 2], which is already a red flag. 
 
-THe userscript itself is obfuscated, as always. However, formatting the userscript shows that strings aren't exactly obfuscated, which led to a discovery shown in [Attachment 3]. Through a process of Javascript deobfuscators (Informal Note: lol imagine not using JScrambler) and some recoding, I was able to extrapolate most of the logic into [Attachment 4]. 
+The userscript itself is obfuscated, as always. However, formatting the userscript shows that strings aren't exactly obfuscated, which led to a discovery shown in [Attachment 3]. Through a process of Javascript deobfuscators (Informal Note: lol imagine not using JScrambler) and some recoding, I was able to extrapolate most of the logic into [Attachment 4]. 
 
-The userscript targets a user through an XSS Self Attack, where the user willingly injects a malicious script. This userscript replaces the Bitcoin payment element with a custom one, where instead of the bitcoin being sent to the store it is sent to the scammer. Their wallet addresses can be found in the variable `bitcoinAddresses` in [Attachment 4].
+The userscript targets a user through an XSS Self Attack, where the user willingly injects a malicious script. This userscript replaces the Bitcoin payment element with a custom one, where instead of the Bitcoin being sent to the store it is sent to the scammer. Their wallet addresses can be found in the variable `bitcoinAddresses` in [Attachment 4].
 
 ### Closing Note
 
-Don't trust what you see in the internet, always approach with skepticism.
+Don't trust what you see on the internet, always approach it with skepticism.
 
 ### Attachments
 [1] [G2A Method v111.pdf](https://github.com/user-attachments/files/17106798/G2A.Method.v111.pdf)
