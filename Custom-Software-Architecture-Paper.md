@@ -4,6 +4,7 @@ General Map:
 1. Event-State Hybrid Communication
 2. Components with Extrapolated Logic
 3. Manager Class with Base Logic and Plugins (Plugin-based System)
+4. Functional Utility Sandboxes
 
 Loosely coupled / decoupled.
 
