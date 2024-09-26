@@ -1,1 +1,12 @@
-`
+Explanation of the general custom architecture that I use to build things.
+
+General Map:
+1. Event-State Hybrid Communication
+2. Components with Extrapolated Logic
+3. Manager Class with Base Logic and Plugins (Plugin-based System)
+
+Loosely coupled / decoupled
+Strong base, exponential development speed and growth
+Extremely strong future proofing
+
+
