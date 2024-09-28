@@ -6,10 +6,9 @@ General Map:
 3. Manager Class with Base Logic and Plugins (Plugin-based System)
 4. Functional Utility Sandboxes
 
-Loosely coupled / decoupled.
-
-Strong base, exponential development speed and growth.
-
-Extremely strong future proofing.
+- Loosely coupled / decoupled.
+- Strong base, exponential development speed and growth.
+- Extremely strong future proofing.
+- Base Logic vs Functional Logic (Logic for a specific function / purpose).
 
 
