@@ -9,6 +9,6 @@ General Map:
 - Loosely coupled / decoupled.
 - Strong base, exponential development speed and growth.
 - Extremely strong future proofing.
-- Base Logic vs Functional Logic (Logic for a specific function / purpose).
+- Base (Core) Logic vs Functional Logic (Logic for a specific function / purpose).
 
 
