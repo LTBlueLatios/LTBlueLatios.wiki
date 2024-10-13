@@ -10,5 +10,6 @@ General Map:
 - Strong base, exponential development speed and growth.
 - Extremely strong future proofing.
 - Base (Core) Logic vs Functional Logic (Logic for a specific function / purpose).
+- Seperation of Concerns, SRP, DRY
 
 
