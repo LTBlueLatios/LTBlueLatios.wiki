@@ -14,3 +14,5 @@ By moving game logic from server-side to client-side, you are immediately plague
 Some other arguments against such logic includes:
 - Fundamentally impossible to hide latency
 - Third Party Issues are not ours to compensate for
+
+This paper will expose the flaws of Client-Authoritative logic, explain why Total Server Authoritative is inherently better, and provide solutions or compromises to problems that Client-Authoritative logic attempted to solve.
