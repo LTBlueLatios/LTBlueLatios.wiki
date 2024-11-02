@@ -2,7 +2,7 @@
 
 This document was curated by BlueLatios. The subject of this document is a [scam] investigation. The investigation was a solo iteration taken with immediate action.
 
-### Contents
+## Contents
 
 On 9/23/24 at around 10:30 AM (GMT+9), massive spam on pastebin.com occurred detailing a "zero-day bypass" that could earn you unlimited gift cards. Knowing it was too good to be true, I investigated this so-called exploit.
 
@@ -14,11 +14,11 @@ The userscript itself is obfuscated, as always. However, formatting the userscri
 
 The userscript targets a user through an XSS Self Attack, where the user willingly injects a malicious script. This userscript replaces the Bitcoin payment element with a custom one, where instead of the Bitcoin being sent to the store it is sent to the scammer. Their wallet addresses can be found in the variable `bitcoinAddresses` in [Attachment 4].
 
-### Closing Note
+## Closing Note
 
 Don't trust what you see on the internet, always approach it with skepticism.
 
-### Attachments
+## Attachments
 [1] [G2A Method v111.pdf](https://github.com/user-attachments/files/17106798/G2A.Method.v111.pdf)
 
 [2] [malicious_userscript.txt](https://github.com/user-attachments/files/17106808/o6fp69.txt)
