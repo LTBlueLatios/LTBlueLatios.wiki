@@ -4,7 +4,7 @@ Note: WIP
 
 Religion has been with humanity as far as we have known. It has served as a glue, keeping society together in the ancient times. It has ensured integrity and success, but alas, we're now in the modern era. 
 
-This argument is not to be an attack against any religious sector, however it is meant to be the author's explanation for why they don't believe in religion.
+This argument is not meant to be an attack against any religious sector, however it is meant to be the author's explanation for why they don't believe in religion.
 
 The following argument clause is used against religion: "Religion is a social construct due to a manifestation from the biological need of social coherence. As a result, any beliefs that arise from such should not be taken literally".
 
