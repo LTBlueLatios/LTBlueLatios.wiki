@@ -20,8 +20,13 @@ Don't trust what you see on the internet, always approach it with skepticism.
 
 ### Attachments
 [1] [G2A Method v111.pdf](https://github.com/user-attachments/files/17106798/G2A.Method.v111.pdf)
+
 [2] [malicious_userscript.txt](https://github.com/user-attachments/files/17106808/o6fp69.txt)
+
 [3] [malicious_obfuscated_code](https://github.com/user-attachments/assets/759df657-9d82-47a1-a386-bffba1734344)
+
 [4] [Deobfuscated Results](https://github.com/user-attachments/files/17106876/deobfuscated_results.txt)
+
 [5] [pastebin_spam_example](https://github.com/user-attachments/assets/b9d5a6b0-7e87-4453-b33b-876c1a89ceef)
+
 [6] [so_called_status_page](https://github.com/user-attachments/assets/37395e1b-419e-4ebd-ac22-9b57746fa295)
