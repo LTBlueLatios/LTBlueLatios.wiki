@@ -1,3 +1,17 @@
-This argument is against religion and its aspects by arguing at its core and undermining it as a simple "social construct".
+Note: WIP
 
-**WIP**
+## Abstract
+
+Religion has been with humanity as far as we have known. It has served as a glue, keeping society together in the ancient times. It has ensured integrity and success, but alas, we're now in the modern era. 
+
+This argument is not to be an attack against any religious sector, however it is meant to be the author's explanation for why they don't believe in religion.
+
+The following argument clause is used against religion: "Religion is a social construct due to a manifestation from the biological need of social coherence. As a result, any beliefs that arise from such should not be taken literally".
+
+Some other points that are used against religion are:
+- Inability to demonstrate proofs via empirical evidence
+- Inability to prove "holy sources" (ex: Holy Bible) as infallible
+- Substituting scientific explanations without a direct and total refute first is a fallacy
+- Subjective experiences do not serve as proofs, they are simply an anecdotal.
+
+This paper will argue against religion as a concept, address the common fallacies and counterarguments, and provide relevant logical explanations for religion's existence. 
