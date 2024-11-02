@@ -2,7 +2,7 @@ Note: WIP
 
 ## Abstract
 
-Client-Authoritative logic is fundamentally flawed. In a perfect server-client modal, the client at best should only be handling the inputs and rendering of the provided server state.
+Client-Authoritative logic is fundamentally flawed. In a perfect server-client model, the client should only be handling the inputs and rendering of the provided server state.
 
 By moving game logic from server-side to client-side, you are immediately plagued with the following:
 - Increased codebase complexity
