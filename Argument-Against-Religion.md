@@ -1,4 +1,4 @@
-Note: WIP
+Note: WIP, Progress is stalled by "Inability to provide an actual definitive argument due to objective vs subjective (theological) definitions".
 
 ## Abstract
 
