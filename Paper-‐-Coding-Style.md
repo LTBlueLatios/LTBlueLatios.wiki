@@ -1,3 +1,5 @@
+Note: WIP
+## Abstract
 Explanation of the general custom architecture that I use to build things.
 
 General Map:
