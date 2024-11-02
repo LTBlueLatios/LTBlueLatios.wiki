@@ -13,5 +13,7 @@ Some other points that are used against religion are:
 - Inability to prove "holy sources" (ex: Holy Bible) as infallible
 - Substituting scientific explanations without a direct and total refute first is a fallacy
 - Subjective experiences do not serve as proofs, they are simply an anecdotal.
+- Burden of Proof lies on religious defendants to demonstrate scientific claims are insufficient. Such refutes must be self fulfilling and argue against the scientific claim as a whole. They cannot be cherry picks. 
+- Religious claims that substitute scientific claims must follow the scientific rules, empirical evidence must be shown and demonstrated
 
 This paper will argue against religion as a concept, address the common fallacies and counterarguments, and provide relevant logical explanations for religion's existence. 
