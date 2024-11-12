@@ -4,7 +4,7 @@ Note: WIP
 
 Kiri (霧/Mist) is the name of a custom court proceeding I've created for highly sophisticated and specialised arguments and debates. It is a court that functions on a fundamentally different level than empirical / objective based arguments, which make up most of the arguments today.
 
-I like to consider the level of arguing I utilise as "true philosophy", and for those who'd like to think otherwise, come bite me. Kiri follows the same principles of thinking: abstractions, rationality, and conceptualisation. It is the highest form of thinking that observes everything from its rules and fundamentals. Objective Evidence is still welcome here, however the weight it carries is drastically reduced or even nullified.
+Kiri follows these principles of thinking: abstractions, rationality, and conceptualisation. It is the highest form of thinking that observes everything from its rules and fundamentals. Objective Evidence is still welcome here, however the weight it carries is drastically reduced or even nullified.
 
 Arguing in the Kiri System requires a special form of thinking, one that heavily focuses on higher-order critical thinking. Here, instead of debating on the integrity of evidence, we debate on the integrity of fundamentals. Instead of arguing "Is religion is true?", we argue "What is religion as a concept, and what role does it serve?".
 
