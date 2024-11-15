@@ -14,3 +14,4 @@ This document will label all the rules, systems, procedures, protocols, and addi
 
 Some Notes
 - Kiri's Philosophy can be best defined as: "But why...?"
+- "Fighting for the recognition of true intellect."
