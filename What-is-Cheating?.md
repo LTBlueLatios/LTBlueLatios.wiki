@@ -6,6 +6,8 @@ So what is the correct definition? I, the author, believe the correct definition
 
 ## First Of All, What is an Unfair Advantage?
 
+## Why Does This Definition Work?
+
 ## So Does This Apply to Minecraft?
 
 ## What about Single-player?
