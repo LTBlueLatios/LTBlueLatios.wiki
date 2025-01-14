@@ -14,7 +14,7 @@ A statement without these mini statements make me incredibly comfortable, howeve
 
 Here's what the example wold be without the mini statements:
 
-Consider if Person A has committed a crime on Person B? Do we determine that Person B is the real source of the crime? What is the purpose of Person B if we imagine Person B as guilty?
+Consider if Person A has committed a crime on Person B? Do we determine that Person B is the real source of the crime? What is the purpose of Person B if we imagine Person A as guilty?
 
 ===========
 
