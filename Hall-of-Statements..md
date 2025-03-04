@@ -1,5 +1,5 @@
 ## Abstract
 
-Statements represent a distinct category in philosophy - they're valid arguments that fall between simple concepts and full academic papers. They're more developed than basic principles, concepts or definitions, as they actually argue for specific positions rather than just explaining terms and building models. Yet they're compact enough to stand alone without requiring extensive elaboration or citation frameworks that longer works demand.
+Statements represent a distinct category in my philosophy - they're valid arguments that fall between simple concepts and full academic papers. They're more developed than basic principles, concepts or definitions, as they actually argue for specific positions rather than just explaining terms and building models. Yet they're compact enough to stand alone without requiring extensive elaboration or citation frameworks that longer works demand.
 
 This section is just my dumping ground for miscellaneous Statements that I felt like writing down whenever they popped into my head. Read 'em, disagree with 'em, whatever. They stand on their own merits without needing the required complexity of an entire paper. That doesn't make any of them less important though, like every argument I make they leave a lasting impact: a precedence. 
